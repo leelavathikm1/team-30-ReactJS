@@ -7,13 +7,19 @@
   </head>
   <body>
     <form>
-      <label for="">Enter Your Name</label>
+      <label>Enter Your Name</label>
       <input type="text" />
       <br /><br />
       <label for="">Age</label>
       <input type="number" /><br />
       <input type="email" placeholder="Enter Email" /><br />
-      <input type="password" placeholder="Type password" /><br />
+      <input
+        type="password"
+        placeholder="Type password"
+        required
+        minlength="3"
+        maxlength="10"
+      /><br />
       <input type="date" /><br />
       <input type="time" /><br />
       <input type="radio" /><br />
@@ -42,6 +48,20 @@
 <input type="checkbox">
 <input type="submit">
 <input type="reset"> -->
+      <br />
+
+      <label>Flower Names</label>
+      <br />
+      <select name="flowers">
+        <option value="">Select Flowers</option>
+        <option value="Rose">Rose</option>
+        <option value="Lilly">Lilly</option>
+        <option value="Jasmine">Jasmine</option>
+        <option value="Gladious">Gladious</option>
+      </select>
+      <br />
+      <label>Enter address</label>
+      <textarea rows="5" cols="30"> </textarea>
     </form>
   </body>
 </html>

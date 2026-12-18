@@ -1,0 +1,9 @@
+h1 {
+  border: 1px solid rgb(27, 9, 192);
+  color: blue;
+}
+img {
+  width: 500px;
+  border: 5px solid red;
+  border-radius: 50px;
+}
